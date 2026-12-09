@@ -1,0 +1,27 @@
+
+name: Hello World Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print First Message
+        run: echo "Hello Abhishek"
+
+      - name: Check Current Directory
+        run: pwd
+
+      - name: Check Runner OS
+        run: uname -a
+
+      - name: List Files
+        run: ls -la
+
+      - name: Print Date
+        run: date
